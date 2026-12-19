@@ -1,0 +1,10 @@
+mkdir -p src/config
+mkdir -p src/server
+mkdir -p src/routes
+mkdir -p src/components
+mkdir -p src/services
+mkdir -p src/models
+
+mkdir -p public/css
+mkdir -p public/js
+mkdir -p public/images
